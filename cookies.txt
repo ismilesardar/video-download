@@ -1,0 +1,4 @@
+# Netscape HTTP Cookie File
+# Add your cookies in netscape format here to support restricted content extraction
+# Example:
+# .instagram.com	TRUE	/	TRUE	1234567890	sessionid	YOUR_SESSION_ID
